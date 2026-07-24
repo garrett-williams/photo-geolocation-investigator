@@ -1,0 +1,20 @@
+Photos can reveal where they were taken through much
+more than GPS.
+
+So I built a defensive photo geolocation investigator in Python.
+
+It extracts EXIF and GPS data, reads signs using EasyOCR, searches
+public map information, and uses CLIP to analyze terrain,
+vegetation, roads, architecture, and scene type.
+
+An evidence-fusion engine then separates confirmed facts from
+unverified hypotheses and refuses to force an exact-location guess
+when evidence is weak.
+
+In a controlled nine-photo evaluation, it achieved 88.9%
+primary-task success, including 100% GPS extraction,
+66.7% candidate-set success, and 100% correct
+refusal when the available evidence was insufficient.
+
+The full project, testing methodology, and source code are available
+on my GitHub.

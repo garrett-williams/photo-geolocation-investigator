@@ -1,0 +1,12 @@
+streamlit
+Pillow
+geopy
+folium
+streamlit-folium
+numpy
+torch
+torchvision
+easyocr
+transformers
+safetensors
+pillow-heif

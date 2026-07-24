@@ -1,0 +1,1 @@
+Developed a defensive photo-geolocation investigator using Python, Streamlit, EasyOCR, CLIP, and OpenStreetMap; achieved 88.9% primary-task success across a controlled nine-photo evaluation, including 100% GPS extraction, 66.7% candidate-set success, and 100% correct low-evidence refusal.

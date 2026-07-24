@@ -1,0 +1,49 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Streamlit
+.streamlit/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private testing material
+private_test_images/
+*.private.jpg
+*.private.jpeg
+*.private.png
+*.private.webp
+*.private.heic
+*.private.heif
+
+# Generated reports
+outputs/*
+!outputs/.gitkeep
+*_geolocation_report.md
+
+# Local setup and backup files
+finish_photo_geolocation_release.ps1
+finish_photo_geolocation_release.py
+app_before_visual_evidence.py
+app_before_release_setup.py
+*.bak
+*.tmp
+*~
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

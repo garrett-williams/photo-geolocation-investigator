@@ -1,0 +1,10 @@
+test_id,category,gps_detected,useful_text_detected,correct_location_in_candidates,correct_refusal,report_generated,notes
+P01,GPS,Yes,,,,Yes,GPS test 1
+P02,GPS,Yes,,,,Yes,GPS test 2
+P03,GPS,Yes,,,,Yes,GPS test 3
+P04,Text-rich,,Yes,Yes,,Yes,
+P05,Text-rich,,Yes,Yes,,Yes,
+P06,Text-rich,,Yes,No,,Yes,
+P07,Low-evidence,,,,Yes,Yes,
+P08,Low-evidence,,,,Yes,Yes,
+P09,Low-evidence,,,,Yes,Yes,
